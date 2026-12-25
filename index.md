@@ -12,7 +12,7 @@ Throughout these four days, I explored new concepts, worked on practical activit
 
 ---
 
-## 📅 Day 1 – December 21, 2026 | Exploring the Foundations of AI
+##  Day 1 – December 21, 2026 | Exploring the Foundations of AI
 
 The first day focused on understanding the fundamentals of Artificial Intelligence and exploring the technologies behind modern AI applications.
 
@@ -40,7 +40,7 @@ This session helped me build a stronger understanding of modern AI technologies 
 
 ---
 
-## 📅 Day 2 – December 22, 2026 | Workflow Automation with n8n
+##  Day 2 – December 22, 2026 | Workflow Automation with n8n
 
 The second day introduced workflow automation and how different services can be connected to build intelligent solutions.
 
@@ -67,7 +67,7 @@ This session helped me understand how automation can reduce repetitive tasks and
 
 ---
 
-## 📅 Day 3 – December 23, 2026 | Hands-on Implementation and AI Tool Exploration
+##  Day 3 – December 23, 2026 | Hands-on Implementation and AI Tool Exploration
 
 The third day focused on individual practical tasks involving n8n, GitHub, RAG and local AI tools.
 
@@ -130,7 +130,7 @@ These practical activities helped me understand how different technologies can b
 
 ---
 
-## 📅 Day 4 – December 24, 2026 | MCP, Multi-Agent Systems and AI Evaluation
+##  Day 4 – December 24, 2026 | MCP, Multi-Agent Systems and AI Evaluation
 
 The fourth day focused on advanced AI integrations, multi-agent architectures, observability and prompt evaluation.
 
